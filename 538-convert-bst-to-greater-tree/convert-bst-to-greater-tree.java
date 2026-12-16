@@ -16,9 +16,9 @@
 class Solution {
     int sum;
     public void dfs(TreeNode root){
-        if(root == null) return ;
+        if(root == null) return;
         dfs(root.right);
-        sum += root.val;
+        sum+= root.val;
         root.val = sum;
         dfs(root.left);
     }
